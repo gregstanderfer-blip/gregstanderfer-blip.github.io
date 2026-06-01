@@ -8,7 +8,6 @@ and a little JavaScript. **No build step.**
 ├── index.html   # all page content (Hero, About, Experience, Skills, Life, Contact)
 ├── styles.css   # all styling (edit the :root variables to re-theme)
 ├── script.js    # footer year + mobile menu toggle
-├── CNAME        # custom domain for GitHub Pages (gregstanderfer.dev)
 └── assets/      # photos + résumé PDF
 ```
 
@@ -24,9 +23,9 @@ Or just `open index.html`.
 
 ## Hosting
 
-Hosted free on **GitHub Pages** from this repo (`gregstanderfer-blip.github.io`),
-served at the custom domain **gregstanderfer.dev** via the `CNAME` file plus DNS
-records at the domain registrar.
+Hosted free on **Netlify**, linked to this GitHub repo for automatic deploys on
+every push to `main`. Served at the custom domain **gregstanderfer.dev** (registered
+at Cloudflare), with the domain configured in Netlify's domain settings.
 
 To re-theme, change the color variables at the top of [styles.css](styles.css)
 (`--accent`, `--bg`, etc.).
